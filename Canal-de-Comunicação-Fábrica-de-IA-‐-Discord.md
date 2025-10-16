@@ -1,5 +1,7 @@
 # Olá, seja bem vindo(a) ao canal de comunicação oficial do Fábrica de IA no discord. :tada:
 
+# Link de acesso: https://discord.gg/VtBS35yTAz
+
 Regras:
 - Seja sempre respeitoso com o próximo;
 - Acesse os canais corretamente.
