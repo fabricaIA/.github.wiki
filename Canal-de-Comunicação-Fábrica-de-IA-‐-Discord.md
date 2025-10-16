@@ -6,7 +6,14 @@ Regras:
 - Seja sempre respeitoso com o próximo;
 - Acesse os canais corretamente.
 
-Neste servidor, temos algumas categorias definidas por suas cores respectivamente:
+Neste servidor temos alguns cargos com sua permissões:
+
+:yellow_square: SIA e Coordenação
+:blue_square: LT
+:red_square: ML
+:green_square: MLOps
+
+Ademais, temos algumas categorias definidas por suas cores respectivamente:
 
 ### Informações Iniciais :green_square:: Esta categoria é dedicada para expor as regras do nosso servidor bem como disponibilizar um chat geral onde o assunto é livre.
 
