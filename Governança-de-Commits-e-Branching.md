@@ -6,7 +6,7 @@ Em nossos projetos, utilizaremos padrões e convenções para o processo de dese
 [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/)<br>
 [Semantic Versioning](https://semver.org/)
 
-Em nossos projetos, teremos as seguintes branchs, master, develop, hotfix, release, feature e support. Quando falarmos em mergeamento, estaremos nos referindo no sentido de cima pra baixo do fluxo GitFlow.
+Em nossos projetos, teremos as seguintes branchs, master, develop, hotfix, release, feature e support. Quando falarmos em mergeamento, estaremos nos referindo no sentido de baixo pra cima do fluxo GitFlow.
 
 
 ![GitFlow](https://cdn-wcsm.alura.com.br/2025/04/imagem3-50.png)
