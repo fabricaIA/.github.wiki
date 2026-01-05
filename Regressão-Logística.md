@@ -1,7 +1,7 @@
 ## O que é o modelo?
 A regressão logística é um modelo utilizado para problemas de classificação, especialmente quando a tarefa é decidir entre duas opções, como “sim” ou “não”. Apesar do nome conter a palavra “regressão”, ela não é usada para prever valores contínuos (regressão linear), mas sim para estimar a probabilidade de um dado pertencer a uma determinada classe. No contexto do projeto, ela pode ser usada para estimar a probabilidade de um contrato possuir ou não aditivo, seja de valor ou de prazo.
 
-## Como ele funciona (intuição)?
+## Como ele funciona?
 O funcionamento do modelo pode ser entendido imaginando uma linha que separa dois grupos de dados. No contexto do projeto, cada contrato seria representado como um ponto, formado a partir de suas características, como valor, prazo e histórico do contratado. A regressão logística tenta encontrar a melhor linha (ou plano, quando há muitas variáveis) que separe contratos com aditivo de contratos sem aditivo. Em vez de apenas dizer a classe final, o modelo calcula uma probabilidade entre 0 e 1, indicando o quão confiante ele está de que aquele contrato pertence à classe “com aditivo”. Quanto mais distante o ponto estiver da linha de separação, maior é essa confiança.
 
 ## Principais hiperparâmetros
