@@ -1,6 +1,6 @@
-## Modelos de Inteligência Artificial
+# Inteligência Artificial
 
-### 🤖 Modelos de Machine Learning (ML)
+## 🤖 Modelos de Machine Learning (ML)
 - [Regressão Logística](https://github.com/fabricaIA/FabricaIA/wiki/Regress%C3%A3o-Log%C3%ADstica);
 
-### 🧠 Modelos de Deep Learning (DL)
+## 🧠 Deep Learning (DL)
