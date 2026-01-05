@@ -39,4 +39,3 @@ Lista de Modelos:
 Deep Learning (DL) é um subcampo do Machine Learning que utiliza redes neurais artificiais com múltiplas camadas para aprender representações mais complexas dos dados. Esses modelos são especialmente eficazes quando há grande volume de informações e padrões não lineares difíceis de capturar com técnicas tradicionais, como em imagens, textos e áudios. Apesar de seu alto poder de representação, o Deep Learning geralmente exige mais dados, maior poder computacional e maior esforço de ajuste, o que torna seu uso mais adequado para cenários específicos. No contexto da Fábrica, o DL pode ser estudado para complementar o ML tradicional, ajudando a equipe a entender quando seu uso é realmente vantajoso e quando modelos mais simples e interpretáveis são a melhor escolha.
 
 Lista de Modelos:
--
