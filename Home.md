@@ -37,6 +37,7 @@ Sinta-se à vontade para explorar os tópicos e contribuir com o conteúdo da WI
 
 * **Machine Learning:** 
     * [[Árvore de Decisão|ml-arvore-decisao]]
+    * [[LightGBM|lightgbm]]
     * [[Random Forest|ml-random-forest]] 
     * [[Regressão Logística|ml-regressao-logistica]]
     * [[XGBoost|ml-xgboost]] 
