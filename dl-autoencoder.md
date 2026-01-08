@@ -30,11 +30,11 @@ Se o contrato for muito diferente do padrão, a reconstrução será pior — e 
 
 ### Requisitos
 
-* **Escalonamento:**
+* **Escalonamento:**    
     ✅ Sim — é altamente recomendado normalizar ou padronizar os dados.  
-* **Dados faltantes:**
+* **Dados faltantes:**    
     ❌ Não aceita NaN — é necessário tratamento ou imputação prévia.  
-* **Sensibilidade a outliers:**
+* **Sensibilidade a outliers:**    
     ⚠️ Sim — é necessário tratamento ou imputação prévia.
 
 ---
