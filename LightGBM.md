@@ -1,6 +1,6 @@
 # 🤖 LightGBM (Light Gradient Boosting Machine)
 
-> **Status:** 🟨 Em Revisão
+> **Status:** 🟨 Em Revisão    
 > **Tags:** #Supervisionado #MachineLearning #Classificacao #Regressao #TabularData #GradientBoosting  
 
 ---
