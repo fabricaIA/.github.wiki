@@ -1,6 +1,6 @@
 # 📈 Regressão Lineal (Simples e Múltipla)
 
-> **Status:** 🟨 Em revisão 
+> **Status:** 🟨 Em revisão    
 > **Tags:** #Supervisionado #Regressao #Estatistica #Parametrico #Interpretavel
 
 
