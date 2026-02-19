@@ -10,6 +10,11 @@
 
 ---
 
+### 🗄️ Eng. de Dados
+* [[Guias Técnicos - Engenheiro de Dados | Engenheiro de Dados]]
+
+---
+
 ### ⚙️ **Eng. Software e MLOps**
 * [[Git & Branching|mlops-git-flow]]
 * [[Ciclo de Vida de ML|mlops-ciclo-vida-ml]]
