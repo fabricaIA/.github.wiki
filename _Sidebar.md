@@ -20,6 +20,7 @@
 
 ### 🗄️ Eng. de Dados
 * [[Guias Técnicos - Engenheiro de Dados | Engenheiro de Dados]]
+
 ---
 
 ### 🧠 **Base de Conhecimento**
