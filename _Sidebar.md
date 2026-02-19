@@ -10,17 +10,16 @@
 
 ---
 
-### 🗄️ Eng. de Dados
-* [[Guias Técnicos - Engenheiro de Dados | Engenheiro de Dados]]
-
----
-
 ### ⚙️ **Eng. Software e MLOps**
 * [[Git & Branching|mlops-git-flow]]
 * [[Ciclo de Vida de ML|mlops-ciclo-vida-ml]]
 * [[Guias Técnicos|mlops-guias-tecnicos-ml]]
 * [Guias Técnicos - Engenharia de Software](https://github.com/fabricaIA/.github/wiki/Engenheiro(a)-de-Software)
 
+---
+
+### 🗄️ Eng. de Dados
+* [[Guias Técnicos - Engenheiro de Dados | Engenheiro de Dados]]
 ---
 
 ### 🧠 **Base de Conhecimento**
