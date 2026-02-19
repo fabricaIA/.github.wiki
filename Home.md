@@ -26,6 +26,7 @@ Sinta-se à vontade para explorar os tópicos e contribuir com o conteúdo da WI
 * [[Git & Branching|mlops-git-flow]]
 * [[Ciclo de Vida de ML|mlops-ciclo-vida-ml]]
 * [[Guias Técnicos|mlops-ciclo-vida-ml]]
+* [Guias Técnico - Engenharia de Software](https://github.com/fabricaIA/.github/wiki/Engenheiro(a)-de-Software)
 
 ---
 
