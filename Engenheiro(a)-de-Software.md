@@ -211,6 +211,7 @@ Operação contínua e evolução.
 
 - Java / Python
 - FastAPI
+- Django
 - Spring Boot
 - Git
 - Lint
@@ -225,7 +226,7 @@ Operação contínua e evolução.
 ## Infraestrutura
 
 - Docker
-- Kubernetes
+- Kubernetes 
 - GitHub Actions
 - Airflow
 - MLflow
