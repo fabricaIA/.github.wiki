@@ -24,12 +24,6 @@ Sinta-se à vontade para explorar os tópicos e contribuir com o conteúdo da WI
 
 Estrutura técnica da Fábrica de IA.
 
-### 🗄️ Eng. de Dados
-*Arquitetura, governança, integração e confiabilidade dos dados ao longo do ciclo de vida das soluções de IA.*
-
-* [[Guias Técnicos - Engenheiro de Dados | Engenheiro de Dados]]
-
-
 ### ⚙️ Eng. de Software e MLOps
 *Processos de desenvolvimento, governança de código e guias técnicos*
 
@@ -37,6 +31,11 @@ Estrutura técnica da Fábrica de IA.
 * [[Ciclo de Vida de ML|mlops-ciclo-vida-ml]]
 * [[Guias Técnicos|mlops-ciclo-vida-ml]]
 * [Guias Técnicos - Engenharia de Software](https://github.com/fabricaIA/.github/wiki/Engenheiro(a)-de-Software)
+
+### 🗄️ Eng. de Dados
+*Arquitetura, governança, integração e confiabilidade dos dados ao longo do ciclo de vida das soluções de IA.*
+
+* [[Guias Técnicos - Engenheiro de Dados | Engenheiro de Dados]]
 
 ---
 
