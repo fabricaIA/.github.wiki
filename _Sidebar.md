@@ -1,15 +1,15 @@
-### 🏠 [[home]]
+## 🏠 [[home]]
 
 ---
 
-### 🧭 **Projeto e Negócio**
+## 🧭 **Projeto e Negócio**
 * [[Visão Geral|projeto-visao-geral]]
 * [[Comunicação|projeto-comunicacao]]
 * [[Metodologias|projeto-metodologia]]
 * [[Organograma|projeto-organograma]]
 
 ---
-### 👥 Perfis Profissionais
+## 👥 Perfis Profissionais
 
 #### ⚙️ **Eng. Software e MLOps**
 * [[Git & Branching|mlops-git-flow]]
@@ -17,14 +17,12 @@
 * [[Guias Técnicos|mlops-guias-tecnicos-ml]]
 * [Guias Técnicos - Engenharia de Software](https://github.com/fabricaIA/.github/wiki/Engenheiro(a)-de-Software)
 
-----
-
-#### 🗄️ Eng. de Dados
+### 🗄️ Eng. de Dados
 * [[Guias Técnicos - Engenheiro de Dados | Engenheiro de Dados]]
 
 ---
 
-### 🧠 **Base de Conhecimento**
+## 🧠 **Base de Conhecimento**
 **Estatística**
 * [[Regressão Linear|ml-regressao-linear]]
 
@@ -46,14 +44,14 @@
 
 ---
 
-### 🛠️ **Ferramentas**
+## 🛠️ **Ferramentas**
 * [[Airflow|ferramentas-airflow]]
 * [[Docker|ferramentas-docker]]
 * [[MLflow|ferramentas-mlflow]]
 
 ---
 
-### 📖 **Contribuição**
+## 📖 **Contribuição**
 * [[Template Apresentação|template-apresentacao]]
 * [[Template Base de Conhecimento|template-base-conhecimento]]
 * [[Template Relatório|template-relatorio]]
