@@ -20,6 +20,16 @@ Sinta-se à vontade para explorar os tópicos e contribuir com o conteúdo da WI
 
 ---
 
+## 👥 Perfis Profissionais
+
+Estrutura técnica da Fábrica de IA.
+
+### 🗄️ Eng. de Dados
+*Arquitetura, governança, integração e confiabilidade dos dados ao longo do ciclo de vida das soluções de IA.*
+
+[[Engenheiro de Dados]]
+
+
 ### ⚙️ Eng. de Software e MLOps
 *Processos de desenvolvimento, governança de código e guias técnicos*
 
