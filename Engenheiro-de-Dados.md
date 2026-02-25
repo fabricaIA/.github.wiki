@@ -23,55 +23,138 @@ Além disso, esse perfil é responsável por viabilizar a reprodutibilidade dos 
 
 ---
 
-## 3. Atuação no Processo da Fábrica de IA
+## 3. Atuação predominante no processo
 
 ### Fase I – Exploração
 
-Análise preliminar de disponibilidade, acessibilidade, qualidade e riscos associados aos dados. Estudo de dashboards existentes, processos institucionais e contextualização das bases disponíveis.
+Nesta fase ocorre a análise preliminar de disponibilidade, acessibilidade, qualidade e riscos associados aos dados. O objetivo é compreender o contexto informacional antes de qualquer definição arquitetural ou modelagem.
+
+#### Atividades principais
+
+- Estudo de dashboards existentes, processos institucionais e contextualização dos dados disponíveis;
+- Mapeamento das fontes de dados: bancos relacionais, APIs, arquivos, planilhas ou sistemas legados;
+- Data profiling:
+  - Identificação de formatos dos dados;
+  - Presença de valores nulos;
+  - Estruturação (estruturados, semi-estruturados ou não estruturados);
+  - Identificação de dados sensíveis.
 
 ### Fase II – Viabilidade e Concepção
 
-Realização de análises exploratórias, avaliação de riscos técnicos e legais, definição da arquitetura de dados e reporte de inconsistências estruturais.
+Nesta etapa são realizadas análises exploratórias aprofundadas, avaliação de riscos técnicos e definição da arquitetura de dados.
+
+#### Atividades principais
+
+- Análise exploratória dos dados, cruzando informações obtidas na fase anterior para teste de hipóteses;
+- Avaliação de riscos técnicos, estruturais e legais;
+- Definição da arquitetura de dados conforme necessidade e características do projeto:
+  - Data Lake;
+  - Data Warehouse;
+  - Data Lakehouse;
+  - Ferramentas e provedores adequados.
+
+#### Modelagem
+
+- Desenvolvimento da relação entre tabelas e entidades;
+- Definição de chaves primárias e estrangeiras;
+- Estruturação voltada ao suporte de modelos de Machine Learning e visualização de dados.
 
 ### Fase III – Desenvolvimento de MVP
 
-Implementação de pipelines reprodutíveis, datasets versionados e estruturação de ambientes de dados compatíveis com práticas de MLOps.
+Nesta fase ocorre a implementação técnica das estruturas definidas anteriormente, garantindo reprodutibilidade e rastreabilidade.
+
+### Atividades principais
+
+#### Pipelines
+- Desenvolvimento de rotinas automáticas para ETL/ELT;
+- Estruturação de fluxos de transformação reprodutíveis.
+
+#### Orquestradores
+- Definição e implementação de ferramentas para:
+  - Controle de tarefas em paralelo;
+  - Gerenciamento de dependências entre scripts;
+  - Monitoramento de execuções.
+
+#### Banco de Features
+- Desenvolvimento de repositório padronizado de variáveis;
+- Centralização de cálculos reutilizáveis;
+- Suporte a múltiplos modelos de IA.
+
+#### Versionamento
+- Implementação de boas práticas de código com Git;
+- Versionamento de datasets;
+- Garantia de reprodutibilidade de experimentos e resultados de modelos de ML.
 
 ---
 
 ## 4. Conhecimentos e Ferramentas Típicas
 
-### 4.1 Coleta e Ingestão de Dados
+### 4.1 Ingestão e Coleta de Dados
 
-- Linguagens e consultas: SQL, Python;
+- Linguagens e consultas: SQL, Python, Bash;
 - Orquestração de fluxo: Airflow, PDI (Pentaho Data Integration);
-- Processamento distribuído: Spark;
-- Streaming de dados: Kafka;
-- Versionamento de dados: DVC, Delta Lake.
+- Processamento de big data: Spark;
+- Versionamento de dados: DVC, Delta Lake;
+- Streaming de dados: Kafka, RabbitMQ, AWS Kinesis.
 
-### 4.2 Exploração e Análise de Dados
+### 4.2 Integração e Gestão de APIs
+
+- Teste e validação de payloads;
+- Gerenciamento de autenticações;
+- Simulação de requisições: Postman;
+- Desenvolvimento de APIs: FastAPI.
+
+### 4.3 Exploração e Análise de Dados
 
 - Ambiente de desenvolvimento: Jupyter Notebook;
-- Manipulação de dados: Pandas, NumPy;
+- Manipulação de dados: Python, Pandas;
 - Visualização: Plotly, Seaborn, Dash, Streamlit, Power BI, Tableau.
 
-### 4.3 Arquitetura e Armazenamento
+### 4.4 Arquitetura de Dados
 
-- Modelos de armazenamento: Data Lake, Lakehouse, Data Mart, Data Warehouse;
+- Modelos de armazenamento:
+  - Data Lake;
+  - Lakehouse;
+  - Data Mart;
+  - Data Warehouse;
+
 - Formatos de arquivos: CSV, XML, JSON;
-- Bancos de dados: Relacionais (SQL) e Não Relacionais (NoSQL);
+
+- Bancos de dados:
+  - Relacionais: PostgreSQL, MySQL, MSSQL;
+  - Não Relacionais: MongoDB, Cassandra;
+
+- Bancos vetoriais:
+  - Pinecone;
+  - Milvus;
+  - pgvector;
+
 - Governança: Catálogo de dados;
-- Ferramentas de gerenciamento (GUI): DBeaver.
 
-### 4.4 Infraestrutura e Pipeline
+- Ferramentas de gerenciamento (GUI): DBeaver, DataGrip.
 
-- Provedores Cloud: AWS, Azure;
-- Metodologias: ETL (Extract, Transform, Load), ELT (Extract, Load, Transform);
-- Execução: Processamento distribuído com Spark;
-- Versionamento de código: Git / GitHub.
+### 4.5 Infraestrutura
 
-### 4.5 Apoio à Implementação de Modelos
+- Provedores Cloud: AWS, Azure, Google Cloud;
+- Containers: Docker, Kubernetes.
 
-- Matemática e manipulação numérica: NumPy;
-- Manipulação de tabelas: Pandas;
-- Processamento de imagens: OpenCV, Pillow.
+### 4.6 Pipeline
+
+- Metodologias:
+  - ETL (Extract, Transform, Load);
+  - ELT (Extract, Load, Transform);
+
+- Execução:
+  - Processamento distribuído: Spark;
+  - Plataformas: Databricks.
+
+### 4.7 Versionamento
+
+- Versionamento de código: Git, GitHub, GitLab;
+- Versionamento de dados: DVC, Delta Lake, Apache Iceberg.
+
+### 4.8 Apoio à Implementação de Modelos
+
+- Matemática e manipulação numérica: NumPy, Math;
+- Processamento de imagem: OpenCV, Pillow;
+- Manipulação de tabelas: Pandas.
