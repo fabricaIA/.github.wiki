@@ -18,7 +18,8 @@
 * [Guias Técnicos - Engenharia de Software](https://github.com/fabricaIA/.github/wiki/Engenheiro(a)-de-Software)
 
 #### 🗄️ Eng. de Dados
-* [[Guias Técnicos - Engenheiro de Dados | Engenheiro de Dados]]
+* [[Guias Técnicos Geral | Engenheiro de Dados]]
+* [Tecnologias Indispensáveis](https://github.com/fabricaIA/.github/wiki/tecnologias%E2%80%90indispensaveis%E2%80%90engenharia%E2%80%90de%E2%80%90dados)
 
 ---
 
