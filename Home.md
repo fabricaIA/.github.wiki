@@ -36,7 +36,7 @@ Estrutura técnica da Fábrica de IA.
 *Arquitetura, governança, integração e confiabilidade dos dados ao longo do ciclo de vida das soluções de IA.*
 
 * [[Guia Técnico Completo | Engenheiro de Dados]]
-* [[Tecnologias Indispensáveis|tecnologias-indispensaveis-engenharia-de-dados ]]
+* [[Tecnologias Indispensáveis|tecnologias-indispensaveis-engenharia-de-dados]]
 
 ---
 
