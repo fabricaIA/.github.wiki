@@ -7,6 +7,7 @@ transformar modelos de IA em soluções de software robustas, utilizáveis, esca
 No contexto da Fábrica de IA, esse perfil atua como a ponte entre o modelo experimental e o sistema em produção, expandindo a visão tradicional da Engenharia de Software ao integrar práticas de Engenharia de Requisitos, Arquitetura de Sistemas e desenvolvimento seguro ao processo de pesquisa e desenvolvimento e construção de sistemas inteligentes. Para isso, traz para o contexto da Fábrica de IA a cultura DevOps (DevSecOps) à construção dos modelos de IA, desde as fases iniciais de sua concepção e análise de viabilidade à implantação e operação desses modelos como partes integrantes de soluções de software, garantindo que requisitos não-funcionais (como segurança, manutenibilidade, escalabilidade e disponibilidade) sejam orgânicos da solução. 
 
 Além disso, esse perfil deve suportar de forma subjacente o processo principal de ML à operacionalização dos artefatos de dados e ML, garantindo a durabilidade e a reprodutibilidade dos experimentos. Portanto, esse perfil é o guardião da cultura DevOps em sentido amplo, garantindo de ponta a ponta a orquestração dos ciclos contínuos de realimentação típicos dos sistemas de ML.
+
 ---
 
 # Papel Estratégico na Fábrica de IA
