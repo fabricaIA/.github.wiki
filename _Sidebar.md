@@ -21,6 +21,9 @@
 * [[Guias Técnicos Geral | Engenheiro de Dados]]
 * [Tecnologias Indispensáveis](https://github.com/fabricaIA/.github/wiki/tecnologias%E2%80%90indispensaveis%E2%80%90engenharia%E2%80%90de%E2%80%90dados)
 
+#### 🤖 Eng. de Machine Learning
+* [[Guias Técnicos | Engenheiro de Machine Learning]]
+
 ---
 
 ## 🧠 **Base de Conhecimento**
