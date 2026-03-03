@@ -270,7 +270,7 @@ Ferramentas e práticas utilizadas:
 
 ---
 
-# 🚀 Projetos Ativos e Integrações
+# Projetos Ativos e Integrações
 
 A atuação do Engenheiro(a) de Software materializa-se na arquitetura e evolução de nossos produtos de Machine Learning. Abaixo estão os projetos que integram nossas soluções preditivas aos sistemas institucionais.
 
@@ -280,7 +280,7 @@ A atuação do Engenheiro(a) de Software materializa-se na arquitetura e evoluç
 
 A **SIMO API** é um serviço construído com **FastAPI** para o ecossistema SIMO. Ela atua encapsulando a complexidade dos modelos de Inteligência Artificial para fornecer predições inteligentes sobre contratos (classificando a ocorrência de aditivos e realizando a regressão de valores financeiros).
 
-### 🏛️ Arquitetura e Implementação
+### Arquitetura e Implementação
 O projeto foi desenhado aplicando rigorosamente as práticas de Engenharia de Software da Fábrica de IA:
 * **Arquitetura em Camadas (Layered Architecture):** Baixo acoplamento com fluxo bem definido entre *Controllers* (validação de dados via Pydantic), *Services* (regras de negócio e Mappers) e *Repositories* (comunicação isolada com a IA).
 * **Performance e MLOps:** Infraestrutura agnóstica a algoritmos (suportando XGBoost, Random Forest, etc.). Utiliza o gerenciamento de memória via evento `lifespan` (startup) para manter os modelos pré-carregados, garantindo inferências de alta velocidade sem sobrecarga de I/O.
