@@ -164,7 +164,7 @@ Sua principal vantagem é a capacidade de integrar texto e código, facilitando 
 
 Links Úteis:
 
-- [Streamlit - Guia Geral](https://medium.com/velotio-perspectives/the-ultimate-beginners-guide-to-jupyter-notebooks-6b00846ed2af)
+- [Guia de utilização (inglês)](https://medium.com/velotio-perspectives/the-ultimate-beginners-guide-to-jupyter-notebooks-6b00846ed2af)
 
 ## 4.2 Streamlit ou Power BI
 
