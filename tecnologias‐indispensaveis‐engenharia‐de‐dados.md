@@ -10,8 +10,6 @@ Esta categoria representa a base estrutural de qualquer projeto de Engenharia de
 
 As ferramentas abaixo constituem o núcleo mínimo para qualquer pipeline funcional.
 
----
-
 ## 1.1 SQL (PostgreSQL / MySQL)
 
 O SQL (Structured Query Language) é a linguagem padrão para interação com bancos de dados relacionais. Em ambientes institucionais ou governamentais, dados estruturados estão majoritariamente armazenados em bancos como PostgreSQL ou MySQL.
@@ -30,8 +28,6 @@ Links Úteis:
 
 - [Guia de utilização (inglês)](https://medium.com/@pratik.941/sql-tutorial-a-guide-to-sql-queries-b6a7cd7da8b6)
 
----
-
 ## 1.2 Python
 
 O Python é a principal linguagem de integração em projetos de dados e Inteligência Artificial. Sua ampla adoção na comunidade científica e corporativa faz dela uma escolha consolidada para orquestrar tarefas, integrar sistemas e aplicar transformações complexas.
@@ -49,7 +45,6 @@ Sua grande vantagem está no vasto ecossistema de bibliotecas voltadas para dado
 Links Úteis:
 - [Guia de utilização](https://medium.com/@alberteije/uma-breve-introdu%C3%A7%C3%A3o-ao-python-8b330c5bc4ce)
 
----
 
 ## 1.3 Pandas
 
@@ -103,8 +98,6 @@ Antes de automatizar uma integração via Python, é recomendável validar manua
 Links Úteis:
 - [Guia de utilização](https://medium.com/trainingcenter/testando-sua-api-com-o-postman-9a927ddc2f93)
 
----
-
 ## 2.3 Docker
 
 O Docker é uma tecnologia de conteinerização que permite empacotar aplicações e suas dependências em um ambiente isolado e reprodutível.
@@ -124,8 +117,6 @@ Mesmo em projetos básicos, o uso de Docker reduz significativamente problemas d
 
 Mesmo em projetos iniciais, é essencial garantir rastreabilidade, controle de mudanças e capacidade de auditoria.
 
----
-
 ## 3.1 Git (GitHub / GitLab)
 
 O Git é o sistema padrão de versionamento de código. Plataformas como GitHub e GitLab permitem armazenar repositórios, controlar versões e colaborar em equipe.
@@ -138,8 +129,6 @@ No contexto da Engenharia de Dados, o Git é utilizado para:
 - Trabalhar com branches para experimentação segura.
 
 O versionamento não é opcional: ele é requisito mínimo para governança e manutenção sustentável do projeto.
-
----
 
 ## 3.2 DVC (Data Version Control)
 
@@ -160,8 +149,6 @@ O DVC representa um diferencial importante quando há necessidade de auditabilid
 
 Antes de qualquer modelagem, é necessário compreender o comportamento, as inconsistências e os riscos presentes nos dados.
 
----
-
 ## 4.1 Jupyter Notebook
 
 O Jupyter Notebook é um ambiente para análise exploratória de dados. Ele permite combinar código, visualizações e documentação em um único documento interativo.
@@ -174,8 +161,6 @@ O Jupyter Notebook é um ambiente para análise exploratória de dados. Ele perm
 - Prototipar transformações.
 
 Sua principal vantagem é a capacidade de integrar texto e código, facilitando reprodutibilidade e compartilhamento técnico.
-
----
 
 ## 4.2 Streamlit ou Power BI
 
