@@ -74,8 +74,6 @@ Links Úteis:
 
 A ingestão garante que o dado saia da origem e chegue ao destino de forma íntegra, rastreável e reprodutível. Mesmo em projetos de menor porte, é necessário estruturar minimamente esse fluxo.
 
----
-
 ## 2.1 DBeaver
 
 O DBeaver é uma ferramenta gráfica (GUI) para administração de bancos de dados. Ele permite conectar-se a diferentes sistemas por meio de uma interface visual intuitiva.
@@ -88,8 +86,6 @@ Sua importância está em:
 - Validar resultados de transformações.
 
 Embora não faça parte diretamente do pipeline automatizado, o DBeaver é fundamental para inspeção, depuração e validação manual durante o desenvolvimento.
-
----
 
 ## 2.2 Postman
 
