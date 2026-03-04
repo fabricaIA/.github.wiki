@@ -8,8 +8,6 @@ No contexto da Fábrica de IA, esse perfil atua como a ponte entre o modelo expe
 
 Além disso, esse perfil deve suportar de forma subjacente o processo principal de ML à operacionalização dos artefatos de dados e ML, garantindo a durabilidade e a reprodutibilidade dos experimentos. Portanto, esse perfil é o guardião da cultura DevOps em sentido amplo, garantindo de ponta a ponta a orquestração dos ciclos contínuos de realimentação típicos dos sistemas de ML.
 
----
-
 # Papel Estratégico na Fábrica de IA
 
 O Engenheiro(a) de Software:
@@ -19,8 +17,6 @@ O Engenheiro(a) de Software:
 - Suporta a operacionalização e reprodutibilidade dos experimentos de ML.
 - Atua como guardião da cultura DevOps ponta a ponta.
 - Orquestra ciclos contínuos de realimentação típicos de sistemas baseados em Machine Learning.
-
----
 
 # Competências e Domínios Técnicos
 
@@ -57,11 +53,7 @@ O Engenheiro(a) de Software:
 - Monitoramento de Data Drift
 - Pipelines de retreino (MLflow, Airflow)
 
----
-
 # Atuação no Processo Lean R&D
-
----
 
 ## 🔎 Fase I – Lean Inception (3 dias)
 
@@ -84,8 +76,6 @@ Alinhamento estratégico e descoberta do MVP.
 
 - Desenho inicial da arquitetura  
 - Stack tecnológica sugerida  
-
----
 
 ## Fase II – Technical Feasibility / Conception (1 mês)
 
@@ -110,8 +100,6 @@ Validação técnica e design da solução.
 - Prova de Conceito (PoC)
 - Especificação de APIs
 - Ambiente de desenvolvimento definido
-
----
 
 ## Fase III – Agile Development (3 meses)
 
@@ -138,8 +126,6 @@ Desenvolvimento do MVP funcional.
 - Documentação da API
 - Cobertura de testes
 
----
-
 ## Fase IV – Transition / Piloto Controlado (2 semanas)
 
 ### Objetivo
@@ -163,8 +149,6 @@ Integração institucional e estabilização.
 - Aplicação em ambiente controlado
 - Dashboards de monitoramento
 - Relatório de performance
-
----
 
 ## Fase V – Continuous Experimentation / Escala e Operação
 
@@ -190,63 +174,6 @@ Operação contínua e evolução.
 - Infraestrutura como código (IaC)
 - Relatórios de observabilidade
 
----
-
-# Ferramentas e Tecnologias
-
-## Desenvolvimento
-
-- Java / Python
-- FastAPI
-- Django
-- Spring Boot
-- Git
-- Lint
-- SonarQube
-
-## Testes
-
-- JUnit
-- Mockito
-- Pytest
-
-## Infraestrutura
-
-- Docker
-- Kubernetes 
-- GitHub Actions
-- Airflow
-- MLflow
-
-## Observabilidade
-
-- OpenTelemetry
-- Spring Actuator
-- Micrometer
-- Prometheus
-- Grafana
-- Data Drift Monitoring
-
-## Banco de Dados
-
-- SQL
-- NoSQL (diferencial)
-
-## Documentação
-
-- Swagger / OpenAPI
-- UML
-- Wiki
-- Manuais técnicos
-
-## Gestão e Design
-
-- GitHub Projects
-- Figma
-- Loveable
-
----
-
 # Concepção e Descoberta de Requisitos
 
 Ferramentas e práticas utilizadas:
@@ -257,8 +184,6 @@ Ferramentas e práticas utilizadas:
 - Etnografia
 - Brainstorming
 
----
-
 # Princípios Norteadores
 
 - Segurança by Design  
@@ -268,13 +193,12 @@ Ferramentas e práticas utilizadas:
 - Reprodutibilidade de experimentos  
 - Integração contínua entre Dados e Engenharia  
 
----
-
 # Projetos Ativos e Integrações
 
 A atuação do Engenheiro(a) de Software materializa-se na arquitetura e evolução de nossos produtos de Machine Learning. Abaixo estão os projetos que integram nossas soluções preditivas aos sistemas institucionais.
 
----
+## Tecnologias e guias de estudos
+[[text](url)](https://github.com/fabricaIA/.github/wiki/Tecnologias-Indispens%C3%A1veis)
 
 ## SIMO API
 
