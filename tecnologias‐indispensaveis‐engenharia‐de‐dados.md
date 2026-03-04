@@ -26,6 +26,10 @@ O domínio de SQL permite:
 
 Além disso, SQL é frequentemente a primeira camada de validação da qualidade dos dados. Mesmo em arquiteturas modernas (lakehouse ou data lakes), SQL continua sendo a interface universal de consulta. Em projetos básicos, é indispensável para extração e preparação inicial dos dados.
 
+Links Úteis:
+
+- [Guia de utilização (inglês)](https://medium.com/@pratik.941/sql-tutorial-a-guide-to-sql-queries-b6a7cd7da8b6)
+
 ---
 
 ## 1.2 Python
