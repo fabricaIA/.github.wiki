@@ -27,7 +27,11 @@ O estado pode ser controlado via `st.session_state`.
 - Estado: `st.session_state`
 - Cache: `@st.cache_data` e `@st.cache_resource`
 
+### Criando a Primeira Visualização
+<img width="500" height="333" alt="image" src="https://github.com/user-attachments/assets/5c8bafca-7beb-47f4-a679-ff961ba0d49f" />
 
+Execute o seguinte comando para iniciar o aplicativo do Streamlit e visualizar o dashboard:
+`streamlit run app.py`
 
 
 
