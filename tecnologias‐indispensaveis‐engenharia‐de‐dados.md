@@ -104,6 +104,9 @@ O Postman permite:
 
 Antes de automatizar uma integração via Python, é recomendável validar manualmente o comportamento da API utilizando o Postman.
 
+Links Úteis:
+- [Guia de utilização](https://medium.com/trainingcenter/testando-sua-api-com-o-postman-9a927ddc2f93)
+
 ---
 
 ## 2.3 Docker
