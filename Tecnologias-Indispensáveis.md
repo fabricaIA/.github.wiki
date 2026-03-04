@@ -1,6 +1,6 @@
 # 🛠️ Tecnologias da Fábrica de IA — Guia de Estudos
 
-> Mapeamento das principais tecnologias utilizadas pelo perfil de **Engenheiro(a) de Software** na Fábrica de IA, com suas aplicações no contexto e links de referência para estudo.
+Mapeamento das principais tecnologias utilizadas pelo perfil de **Engenheiro(a) de Software** na Fábrica de IA, com suas aplicações no contexto e links de referência para estudo.
 
 ---
 
