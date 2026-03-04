@@ -29,8 +29,9 @@ Estrutura técnica da Fábrica de IA.
 
 * [[Git & Branching|mlops-git-flow]]
 * [[Ciclo de Vida de ML|mlops-ciclo-vida-ml]]
-* [[Guias Técnicos|mlops-ciclo-vida-ml]]
-* [Guias Técnicos - Engenharia de Software](https://github.com/fabricaIA/.github/wiki/Engenheiro(a)-de-Software)
+* [Guias Técnicos Geral](https://github.com/fabricaIA/.github/wiki/Engenheiro(a)-de-Software)
+* [Tecnologias Indispensáveis](https://github.com/fabricaIA/.github/wiki/Tecnologias-Indispens%C3%A1veis)
+* [APIs](https://github.com/fabricaIA/.github/wiki/APIs)
 
 ### 🗄️ Eng. de Dados
 *Arquitetura, governança, integração e confiabilidade dos dados ao longo do ciclo de vida das soluções de IA.*
