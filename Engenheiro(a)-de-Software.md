@@ -1,6 +1,6 @@
 # Engenheiro(a) de Software
 
-### Responsabilidade Central
+## Responsabilidade Central
 
 Transformar modelos de IA em soluções de software robustas, utilizáveis, escaláveis, seguras e perfeitamente integradas ao ecossistema tecnológico governamental, garantindo que a inovação transforme a prestação do serviço público e institucional de forma efetiva e sustentável.
 
@@ -8,7 +8,9 @@ No contexto da Fábrica de IA, esse perfil atua como a ponte entre o modelo expe
 
 Além disso, esse perfil deve suportar de forma subjacente o processo principal de ML à operacionalização dos artefatos de dados e ML, garantindo a durabilidade e a reprodutibilidade dos experimentos. Portanto, esse perfil é o guardião da cultura DevOps em sentido amplo, garantindo de ponta a ponta a orquestração dos ciclos contínuos de realimentação típicos dos sistemas de ML.
 
-### Papel Estratégico na Fábrica de IA
+<hr style="border: 0; border-top: 0.01px solid #e0e0e0;">
+
+## Papel Estratégico na Fábrica de IA
 
 O Engenheiro(a) de Software:
 
@@ -18,9 +20,9 @@ O Engenheiro(a) de Software:
 - Atua como guardião da cultura DevOps ponta a ponta.
 - Orquestra ciclos contínuos de realimentação típicos de sistemas baseados em Machine Learning.
 
-### Competências e Domínios Técnicos
+## Competências e Domínios Técnicos
 
-#### 1️⃣ Engenharia de Software e Requisitos
+### 1️⃣ Engenharia de Software e Requisitos
 
 - Levantamento de requisitos funcionais e não-funcionais
 - Modelagem de processos (AS-IS / TO-BE)
@@ -28,7 +30,7 @@ O Engenheiro(a) de Software:
 - Código limpo
 - Arquitetura de banco de dados
 
-#### 2️⃣ Arquitetura e Integração
+### 2️⃣ Arquitetura e Integração
 
 - Microsserviços e monólitos
 - APIs REST e gRPC
@@ -36,14 +38,14 @@ O Engenheiro(a) de Software:
 - Integração com sistemas legados
 - Integração com infraestruturas institucionais
 
-#### 3️⃣ Qualidade e Testabilidade
+### 3️⃣ Qualidade e Testabilidade
 
 - Pirâmide de testes (unitário, integração, regressão)
 - Property-based testing
 - Testes automatizados
 - Observabilidade como parte da arquitetura
 
-#### 4️⃣ DevSecOps e MLOps
+### 4️⃣ DevSecOps e MLOps
 
 - Conteinerização (Docker)
 - Orquestração (Kubernetes)
@@ -53,109 +55,109 @@ O Engenheiro(a) de Software:
 - Monitoramento de Data Drift
 - Pipelines de retreino (MLflow, Airflow)
 
-### Atuação no Processo Lean R&D
+## Atuação no Processo Lean R&D
 
-#### 🔎 Fase I – Lean Inception (3 dias)
+### 🔎 Fase I – Lean Inception (3 dias)
 
-##### Objetivo
+#### Objetivo
 Alinhamento estratégico e descoberta do MVP.
 
-##### Atividades
+#### Atividades
 
 - Avaliar viabilidade técnica de integração com sistemas legados
 - Definir requisitos não-funcionais (segurança, escalabilidade, latência)
 - Contribuir com arquitetura macro do MVP
 
-##### Inputs
+#### Inputs
 
 - Visão do produto  
 - Dores dos usuários  
 - Restrições institucionais  
 
-##### Outputs
+#### Outputs
 
 - Desenho inicial da arquitetura  
 - Stack tecnológica sugerida  
 
-#### Fase II – Technical Feasibility / Conception (1 mês)
+### Fase II – Technical Feasibility / Conception (1 mês)
 
-##### Objetivo
+#### Objetivo
 Validação técnica e design da solução.
 
-##### Atividades
+#### Atividades
 
 - Prototipar APIs (Swagger/OpenAPI)
 - Modelar banco de dados (SQL/NoSQL)
 - Validar infraestrutura Docker
 - Definir contratos entre time de Dados e Backend
 
-##### Inputs
+#### Inputs
 
 - Modelo de ML preliminar
 - Fontes de dados identificadas
 - Requisitos de segurança
 
-##### Outputs
+#### Outputs
 
 - Prova de Conceito (PoC)
 - Especificação de APIs
 - Ambiente de desenvolvimento definido
 
-#### Fase III – Agile Development (3 meses)
+### Fase III – Agile Development (3 meses)
 
-##### Objetivo
+#### Objetivo
 Desenvolvimento do MVP funcional.
 
-##### Atividades
+#### Atividades
 
 - Desenvolvimento de APIs robustas (FastAPI / Spring Boot)
 - Implementação de RAG e integração com LLMs comerciais
 - Testes unitários e integração (JUnit, Pytest, Mockito)
 - CI/CD automatizado (GitHub Actions)
 
-##### Inputs
+#### Inputs
 
 - Modelos treinados
 - Artefatos de dados
 - Backlog priorizado
 
-##### Outputs
+#### Outputs
 
 - Código versionado
 - Imagem Docker
 - Documentação da API
 - Cobertura de testes
 
-#### Fase IV – Transition / Piloto Controlado (2 semanas)
+### Fase IV – Transition / Piloto Controlado (2 semanas)
 
-##### Objetivo
+#### Objetivo
 Integração institucional e estabilização.
 
-##### Atividades
+#### Atividades
 
 - Deploy em homologação (GCP, AWS, Azure ou infra local)
 - Configuração de observabilidade (Logging, Métricas, Tracing)
 - Testes de carga e performance
 - Garantia de segurança e conformidade
 
-##### Inputs
+#### Inputs
 
 - MVP funcional
 - Credenciais institucionais
 - Ambiente de piloto
 
-##### Outputs
+#### Outputs
 
 - Aplicação em ambiente controlado
 - Dashboards de monitoramento
 - Relatório de performance
 
-#### Fase V – Continuous Experimentation / Escala e Operação
+### Fase V – Continuous Experimentation / Escala e Operação
 
-##### Objetivo
+#### Objetivo
 Operação contínua e evolução.
 
-##### Atividades
+#### Atividades
 
 - Orquestração via Kubernetes
 - Pipelines MLOps (MLflow / Airflow)
@@ -163,18 +165,18 @@ Operação contínua e evolução.
 - Correção de vulnerabilidades
 - Manutenção evolutiva
 
-##### Inputs
+#### Inputs
 
 - Feedback do piloto
 - Logs e métricas de produção
 
-##### Outputs
+#### Outputs
 
 - Sistema escalável em produção
 - Infraestrutura como código (IaC)
 - Relatórios de observabilidade
 
-### Concepção e Descoberta de Requisitos
+## Concepção e Descoberta de Requisitos
 
 Ferramentas e práticas utilizadas:
 
@@ -184,7 +186,7 @@ Ferramentas e práticas utilizadas:
 - Etnografia
 - Brainstorming
 
-### Princípios Norteadores
+## Princípios Norteadores
 
 - Segurança by Design  
 - Escalabilidade como requisito nativo  
@@ -193,10 +195,10 @@ Ferramentas e práticas utilizadas:
 - Reprodutibilidade de experimentos  
 - Integração contínua entre Dados e Engenharia  
 
-### Projetos Ativos e Integrações
+## Projetos Ativos e Integrações
 
 A atuação do Engenheiro(a) de Software materializa-se na arquitetura e evolução de nossos produtos de Machine Learning. Abaixo estão os projetos que integram nossas soluções preditivas aos sistemas institucionais.
 
-### 📚 Recursos
+## 📚 Recursos
 - [Tecnologias Indispensáveis](https://github.com/fabricaIA/.github/wiki/Tecnologias-Indispensáveis)
 - [APIs Desenvolvidas](https://github.com/fabricaIA/.github/wiki/APIs)
