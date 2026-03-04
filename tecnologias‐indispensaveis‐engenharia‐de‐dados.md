@@ -162,6 +162,10 @@ O Jupyter Notebook é um ambiente para análise exploratória de dados. Ele perm
 
 Sua principal vantagem é a capacidade de integrar texto e código, facilitando reprodutibilidade e compartilhamento técnico.
 
+Links Úteis:
+
+- [Streamlit - Guia Geral](https://medium.com/velotio-perspectives/the-ultimate-beginners-guide-to-jupyter-notebooks-6b00846ed2af)
+
 ## 4.2 Streamlit ou Power BI
 
 Ferramentas de visualização transformam análises técnicas em representações compreensíveis para gestores e equipes multidisciplinares.
