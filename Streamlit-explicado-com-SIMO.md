@@ -324,6 +324,4 @@ Isso abre o dashboard no navegador em `http://localhost:8501`
 
 1. **Organize com `st.columns()` e `st.tabs()`** → Dashboard fica limpo e profissional
 2. **Use `@st.cache_data` para dados** → Melhora performance drasticamente
-3. **Use emojis nos rótulos** → Deixa a interface mais intuitiva
-4. **Explique o que cada filtro faz** → Melhor UX para usuários
-5. **Use `with st.spinner()`** → Feedback visual durante processamento
+3. **Use `with st.spinner()`** → Feedback visual durante processamento
