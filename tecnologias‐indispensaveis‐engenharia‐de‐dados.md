@@ -190,3 +190,8 @@ Ferramentas de visualização transformam análises técnicas em representaçõe
 **Power BI** é uma plataforma de Business Intelligence amplamente utilizada em ambientes institucionais. Permite construir dashboards, integrar múltiplas fontes de dados e monitorar indicadores de qualidade e desempenho.
 
 Mesmo dashboards simples ajudam a identificar inconsistências, lacunas e riscos antes da etapa de modelagem.
+
+Links Úteis:
+
+- [Streamlit - Guia Geral](https://medium.com/@coutinholps/dashboard-r%C3%A1pido-com-python-e-streamlit-6aa7df1fda49)
+- [Streamlit - SIMO](https://github.com/fabricaIA/.github/wiki/Streamlit-explicado-com-SIMO)
