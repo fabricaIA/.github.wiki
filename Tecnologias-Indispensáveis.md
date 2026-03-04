@@ -9,16 +9,16 @@
 ### Python
 **Aplicação:** Desenvolvimento de APIs, pipelines de ML, automações e scripts de dados.
 
-- 📘 [Documentação Oficial](https://docs.python.org/3/)](https://docs.python.org/3/)
-- 🎓 [Python para Iniciantes – Real Python](https://realpython.com/)](https://realpython.com/)
-- 🎓 [Curso Python – CS50P (Harvard)](https://cs50.harvard.edu/python/)](https://cs50.harvard.edu/python/)
+- 📘 [[Documentação Oficial](https://docs.python.org/3/)](https://docs.python.org/3/)
+- 🎓 [[Python para Iniciantes – Real Python](https://realpython.com/)](https://realpython.com/)
+- 🎓 [[Curso Python – CS50P (Harvard)](https://cs50.harvard.edu/python/)](https://cs50.harvard.edu/python/)
 
 ### Java
 **Aplicação:** Desenvolvimento de backends robustos com Spring Boot, integração com sistemas legados.
 
-- 📘 [Documentação Oficial](https://docs.oracle.com/en/java/)](https://docs.oracle.com/en/java/)
-- 🎓 [Java Tutorial – Oracle](https://dev.java/learn/)](https://dev.java/learn/)
-- 🎓 [Baeldung – Java & Spring](https://www.baeldung.com/)](https://www.baeldung.com/)
+- 📘 [[Documentação Oficial](https://docs.oracle.com/en/java/)](https://docs.oracle.com/en/java/)
+- 🎓 [[Java Tutorial – Oracle](https://dev.java/learn/)](https://dev.java/learn/)
+- 🎓 [[Baeldung – Java & Spring](https://www.baeldung.com/)](https://www.baeldung.com/)
 
 ---
 
@@ -27,15 +27,15 @@
 ### FastAPI
 **Aplicação:** Construção de APIs RESTful de alta performance para servir modelos de ML (ex.: SIMO API).
 
-- 📘 [Documentação Oficial](https://fastapi.tiangolo.com/)](https://fastapi.tiangolo.com/)
-- 🎓 [Tutorial Oficial – FastAPI](https://fastapi.tiangolo.com/tutorial/)](https://fastapi.tiangolo.com/tutorial/)
-- 🎓 [FastAPI – Real Python](https://realpython.com/fastapi-python-web-apis/)](https://realpython.com/fastapi-python-web-apis/)
+- 📘 [[Documentação Oficial](https://fastapi.tiangolo.com/)](https://fastapi.tiangolo.com/)
+- 🎓 [[Tutorial Oficial – FastAPI](https://fastapi.tiangolo.com/tutorial/)](https://fastapi.tiangolo.com/tutorial/)
+- 🎓 [[FastAPI – Real Python](https://realpython.com/fastapi-python-web-apis/)](https://realpython.com/fastapi-python-web-apis/)
 
 ### Spring Boot
 **Aplicação:** Desenvolvimento de microsserviços em Java para ambientes corporativos e governamentais.
 
-- 📘 [Documentação Oficial](https://spring.io/projects/spring-boot)](https://spring.io/projects/spring-boot)
-- 🎓 [Spring Guides](https://spring.io/guides)](https://spring.io/guides)
+- 📘 [[Documentação Oficial](https://spring.io/projects/spring-boot)](https://spring.io/projects/spring-boot)
+- 🎓 [[Spring Guides](https://spring.io/guides)](https://spring.io/guides)
 ---
 
 ## 🧪 Testes
@@ -65,9 +65,9 @@
 ### Kubernetes
 **Aplicação:** Orquestração de contêineres em produção, garantindo escalabilidade e alta disponibilidade.
 
-- 📘 [Documentação Oficial](https://kubernetes.io/docs/)](https://kubernetes.io/docs/)
-- 🎓 [Kubernetes Basics](https://kubernetes.io/docs/tutorials/kubernetes-basics/)](https://kubernetes.io/docs/tutorials/kubernetes-basics/)
-- 🎓 [KillerCoda – Labs Interativos](https://killercoda.com/kubernetes)](https://killercoda.com/kubernetes)
+- 📘 [[Documentação Oficial](https://kubernetes.io/docs/)](https://kubernetes.io/docs/)
+- 🎓 [[Kubernetes Basics](https://kubernetes.io/docs/tutorials/kubernetes-basics/)](https://kubernetes.io/docs/tutorials/kubernetes-basics/)
+- 🎓 [[KillerCoda – Labs Interativos](https://killercoda.com/kubernetes)](https://killercoda.com/kubernetes)
 
 ---
 
@@ -76,9 +76,9 @@
 ### GitHub Actions
 **Aplicação:** Automação de pipelines CI/CD — build, testes, análise estática e deploy contínuo.
 
-- 📘 [Documentação Oficial](https://docs.github.com/en/actions)](https://docs.github.com/en/actions)
-- 🎓 [GitHub Actions – Tutorial Oficial](https://docs.github.com/en/actions/learn-github-actions)](https://docs.github.com/en/actions/learn-github-actions)
-- 🎓 [GitHub Actions – freeCodeCamp](https://www.youtube.com/watch?v=R8_veQiYBjI)](https://www.youtube.com/watch?v=R8_veQiYBjI)
+- 📘 [[Documentação Oficial](https://docs.github.com/en/actions)](https://docs.github.com/en/actions)
+- 🎓 [[GitHub Actions – Tutorial Oficial](https://docs.github.com/en/actions/learn-github-actions)](https://docs.github.com/en/actions/learn-github-actions)
+- 🎓 [[GitHub Actions – freeCodeCamp](https://www.youtube.com/watch?v=R8_veQiYBjI)](https://www.youtube.com/watch?v=R8_veQiYBjI)
 
 ---
 
@@ -87,16 +87,16 @@
 ### MLflow
 **Aplicação:** Rastreamento de experimentos, versionamento de modelos e pipelines de retreino.
 
-- 📘 [Documentação Oficial](https://mlflow.org/docs/latest/index.html)](https://mlflow.org/docs/latest/index.html)
-- 🎓 [MLflow Quickstart](https://mlflow.org/docs/latest/getting-started/intro-quickstart/index.html)](https://mlflow.org/docs/latest/getting-started/intro-quickstart/index.html)
-- 🎓 [MLflow – Tutorial Prático (YouTube)](https://www.youtube.com/watch?v=ksYIVDue8ak)](https://www.youtube.com/watch?v=ksYIVDue8ak)
+- 📘 [[Documentação Oficial](https://mlflow.org/docs/latest/index.html)](https://mlflow.org/docs/latest/index.html)
+- 🎓 [[MLflow Quickstart](https://mlflow.org/docs/latest/getting-started/intro-quickstart/index.html)](https://mlflow.org/docs/latest/getting-started/intro-quickstart/index.html)
+- 🎓 [[MLflow – Tutorial Prático (YouTube)](https://www.youtube.com/watch?v=ksYIVDue8ak)](https://www.youtube.com/watch?v=ksYIVDue8ak)
 
 ### Apache Airflow
 **Aplicação:** Orquestração de pipelines de dados e ML, agendamento de retreinos automáticos.
 
-- 📘 [Documentação Oficial](https://airflow.apache.org/docs/)](https://airflow.apache.org/docs/)
-- 🎓 [Airflow Tutorial Oficial](https://airflow.apache.org/docs/apache-airflow/stable/tutorial/)](https://airflow.apache.org/docs/apache-airflow/stable/tutorial/)
-- 🎓 [Airflow – Astronomer Learn](https://www.astronomer.io/docs/learn/)](https://www.astronomer.io/docs/learn/)
+- 📘 [[Documentação Oficial](https://airflow.apache.org/docs/)](https://airflow.apache.org/docs/)
+- 🎓 [[Airflow Tutorial Oficial](https://airflow.apache.org/docs/apache-airflow/stable/tutorial/)](https://airflow.apache.org/docs/apache-airflow/stable/tutorial/)
+- 🎓 [[Airflow – Astronomer Learn](https://www.astronomer.io/docs/learn/)](https://www.astronomer.io/docs/learn/)
 
 ---
 
@@ -105,8 +105,8 @@
 ### Prometheus
 **Aplicação:** Coleta de métricas de aplicações e modelos em produção.
 
-- 📘 [Documentação Oficial](https://prometheus.io/docs/)](https://prometheus.io/docs/)
-- 🎓 [Prometheus Getting Started](https://prometheus.io/docs/prometheus/latest/getting_started/)](https://prometheus.io/docs/prometheus/latest/getting_started/)
+- 📘 [[Documentação Oficial](https://prometheus.io/docs/)](https://prometheus.io/docs/)
+- 🎓 [[Prometheus Getting Started](https://prometheus.io/docs/prometheus/latest/getting_started/)](https://prometheus.io/docs/prometheus/latest/getting_started/)
 
 ---
 
@@ -115,15 +115,15 @@
 ### SQL (PostgreSQL / MySQL)
 **Aplicação:** Modelagem e consulta de dados estruturados, base de dados transacionais.
 
-- 📘 [PostgreSQL Docs](https://www.postgresql.org/docs/)](https://www.postgresql.org/docs/)
-- 🎓 [SQLZoo – Exercícios Interativos](https://sqlzoo.net/)](https://sqlzoo.net/)
-- 🎓 [Mode SQL Tutorial](https://mode.com/sql-tutorial/)](https://mode.com/sql-tutorial/)
+- 📘 [[PostgreSQL Docs](https://www.postgresql.org/docs/)](https://www.postgresql.org/docs/)
+- 🎓 [[SQLZoo – Exercícios Interativos](https://sqlzoo.net/)](https://sqlzoo.net/)
+- 🎓 [[Mode SQL Tutorial](https://mode.com/sql-tutorial/)](https://mode.com/sql-tutorial/)
 
 ### NoSQL (MongoDB / Redis)
 **Aplicação:** Armazenamento de dados não estruturados, cache e alta escalabilidade.
 
-- 📘 [MongoDB Docs](https://www.mongodb.com/docs/)](https://www.mongodb.com/docs/)
-- 🎓 [MongoDB University](https://learn.mongodb.com/)](https://learn.mongodb.com/)
+- 📘 [[MongoDB Docs](https://www.mongodb.com/docs/)](https://www.mongodb.com/docs/)
+- 🎓 [[MongoDB University](https://learn.mongodb.com/)](https://learn.mongodb.com/)
 
 ---
 
