@@ -1,10 +1,7 @@
-# Streamlit explicado com SIMO
+Este documento mostra como o Streamlit foi utilizado no arquivo `dashboard_app.py` presente no repositório `SIMO-DESAFIO`, na branch `feature/dashboard`, para criar um dashboard interativo.
 
-Este documento mostra como o Streamlit foi utilizado no `dashboard_app.py` para criar um dashboard interativo.
 
----
-
-## 📌 O que é Streamlit?
+## O que é Streamlit?
 
 Streamlit é uma biblioteca Python que transforma scripts simples em aplicações web interativas **sem precisar de HTML/CSS/JavaScript**. Em poucas linhas de código, você cria gráficos, filtros e dashboards!
 
