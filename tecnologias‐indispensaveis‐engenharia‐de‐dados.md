@@ -42,6 +42,9 @@ Na Engenharia de Dados, Python é utilizado para:
 
 Sua grande vantagem está no vasto ecossistema de bibliotecas voltadas para dados, estatística e integração com sistemas externos.
 
+Links Úteis:
+- [Guia de utilização](https://medium.com/@alberteije/uma-breve-introdu%C3%A7%C3%A3o-ao-python-8b330c5bc4ce)
+
 ---
 
 ## 1.3 Pandas
@@ -56,6 +59,10 @@ O Pandas é a principal biblioteca de manipulação de dados tabulares em Python
 - Validação preliminar antes do armazenamento final.
 
 Em projetos básicos, o Pandas é frequentemente o primeiro ambiente de tratamento após a ingestão dos dados. Ele permite configurar regras de transformação que posteriormente podem ser incorporadas a pipelines automatizados.
+
+Links Úteis:
+- [Guia de utilização básica](https://medium.com/@dev.daniel.amorim/python-pandas-24ab58577de5)
+- [Análise exploratória](https://medium.com/@renata-biaggi/guia-completo-an%C3%A1lise-explorat%C3%B3ria-de-dados-com-python-2964fa2940f4)
 
 ---
 
