@@ -10,3 +10,7 @@ O projeto foi desenhado aplicando rigorosamente as práticas de Engenharia de So
 
 🔗 **Acesse o Código-Fonte e a Documentação Técnica Integrada:**
 [SIMO API - Repositório GitHub](https://github.com/fabricaIA/SIMO-Desafio/tree/main/src)
+
+### Endpoints
+
+[Classificação](https://github.com/fabricaIA/.github/wiki/Classifica%C3%A7%C3%A3o)
