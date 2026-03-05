@@ -17,4 +17,6 @@ O projeto foi desenhado aplicando rigorosamente as práticas de Engenharia de So
 
 [Classificação em lotes](https://github.com/fabricaIA/.github/wiki/Classifica%C3%A7%C3%A3o-em-lotes)
 
+[Regressão](https://github.com/fabricaIA/.github/wiki/Regress%C3%A3o)
+
 [Regressão em lotes](https://github.com/fabricaIA/.github/wiki/Regress%C3%A3o-em-lotes)
