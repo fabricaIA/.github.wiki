@@ -6,7 +6,7 @@
 * [Exemplo](#exemplo)
 * [Resposta](#resposta)
 * [HTTP Status](#http-status)
-* [Fluxo de Execução](#fluxo-de-execução)
+* [Diagrama de sequência](#Diagrama-de-sequência)
 
 ---
 
