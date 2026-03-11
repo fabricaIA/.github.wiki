@@ -111,6 +111,9 @@ Sua importância em projetos de dados está em:
 
 Mesmo em projetos básicos, o uso de Docker reduz significativamente problemas de inconsistência entre máquinas e melhora a reprodutibilidade técnica.
 
+Links Úteis:
+- [Guia de utilização](https://medium.com/data-hackers/docker-do-zero-a-marinheiro-adf4d9087f76)
+
 ---
 
 # 3. Versionamento
@@ -129,6 +132,9 @@ No contexto da Engenharia de Dados, o Git é utilizado para:
 - Trabalhar com branches para experimentação segura.
 
 O versionamento não é opcional: ele é requisito mínimo para governança e manutenção sustentável do projeto.
+
+Links Úteis:
+- [Guia de utilização](https://medium.com/@hitoshyamamoto/git-na-pr%C3%A1tica-um-guia-completo-e-explicado-para-iniciantes-7cdaf1914e1f)
 
 ## 3.2 DVC (Data Version Control)
 
