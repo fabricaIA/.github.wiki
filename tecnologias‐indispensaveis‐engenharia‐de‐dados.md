@@ -83,7 +83,7 @@ Sua importância está em:
 Embora não faça parte diretamente do pipeline automatizado, o DBeaver é fundamental para inspeção, depuração e validação manual durante o desenvolvimento.
 
 Links Úteis:
-- [Guia de utilização](https://blog.diegopinho.com.br/administre-seus-bancos-de-dados-com-o-dbeaver-a63d19187bc1)
+- [Guia de utilização](https://medium.com/@edilsonathaydejunior/dbeaver-explorando-o-universo-dos-bancos-de-dados-5e55048eaf08)
 
 ## 2.2 Postman
 
