@@ -82,6 +82,9 @@ Sua importância está em:
 
 Embora não faça parte diretamente do pipeline automatizado, o DBeaver é fundamental para inspeção, depuração e validação manual durante o desenvolvimento.
 
+Links Úteis:
+- [Guia de utilização](https://blog.diegopinho.com.br/administre-seus-bancos-de-dados-com-o-dbeaver-a63d19187bc1)
+
 ## 2.2 Postman
 
 O Postman é uma ferramenta para teste e exploração de APIs. Em projetos que dependem de dados externos, o acesso geralmente ocorre por meio de APIs REST.
@@ -152,6 +155,7 @@ O DVC representa um diferencial importante quando há necessidade de auditabilid
 
 Links Úteis:
 - [Guia de utilização](https://medium.com/@andre-almd/utilizando-o-data-version-control-dvc-em-projetos-de-machine-learning-9db074d75c02)
+- [[Guia DVC (Data Version Control)|Guia DVC (Data Version Control)]]
 
 ---
 
