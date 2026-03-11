@@ -135,6 +135,7 @@ O versionamento não é opcional: ele é requisito mínimo para governança e ma
 
 Links Úteis:
 - [Guia de utilização](https://medium.com/@hitoshyamamoto/git-na-pr%C3%A1tica-um-guia-completo-e-explicado-para-iniciantes-7cdaf1914e1f)
+- [Além do Básico](https://itanuromero.medium.com/al%C3%A9m-do-b%C3%A1sico-como-git-funciona-e-como-us%C3%A1-lo-da-maneira-correta-9c48ddd0711d)
 
 ## 3.2 DVC (Data Version Control)
 
@@ -148,6 +149,9 @@ Ele possibilita:
 - Armazenar dados em repositórios externos (storage remoto).
 
 O DVC representa um diferencial importante quando há necessidade de auditabilidade ou quando múltiplas versões de dados são utilizadas.
+
+Links Úteis:
+- [Guia de utilização](https://medium.com/@andre-almd/utilizando-o-data-version-control-dvc-em-projetos-de-machine-learning-9db074d75c02)
 
 ---
 
