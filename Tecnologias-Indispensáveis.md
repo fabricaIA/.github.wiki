@@ -115,17 +115,201 @@ Este guia descreve como implementar a pilha de observabilidade (Métricas e Logs
 
 #### Dependências
 
-#### Dependências
+Adicione ao seu arquivo `requirements.txt`:
+```text
+prometheus-fastapi-instrumentator==7.0.0
+prometheus-client
+```
 
-#### Dependências
+#### Estrutura de Métricas Personalizadas
 
-#### Dependências
+Crie o arquivo `api/infra/monitoring/metrics.py` para definir os seletores de dados que serão enviados ao Prometheus.
 
-#### Dependências
+```python
+from prometheus_client import Counter, Histogram
 
-#### Dependências
+# Contador de predições por tipo e resultado
+PREDICTION_COUNTER = Counter(
+    'simo_predictions_total',
+    'Total de predições realizadas',
+    ['model_type', 'result'] # Labels para filtrar no Grafana
+)
 
-#### Dependências
+# Histograma para ver a distribuição dos valores preditos
+ADITIVO_VALUE_GAUGE = Histogram(
+    'simo_aditivo_value_percent',
+    'Valor percentual predito para o aditivo',
+    buckets=[0, 5, 10, 20, 50, 100]
+)
+```
+
+#### Configuração da API (main.py)
+
+No arquivo principal, configure o logger para salvar em arquivo (para o Promtail ler) e instrumente o FastAPI.
+
+> **Importante:** Evite o uso de **emojis** nos logs para prevenir erros de codificação no Loki/Grafana.
+
+```python
+import logging
+from prometheus_fastapi_instrumentator import Instrumentator
+
+# Configuração de Logs
+logging.basicConfig(
+    level=logging.INFO,
+    format="%(asctime)s [%(levelname)s] %(name)s: %(message)s",
+    handlers=[
+        logging.FileHandler("logs/api.log", encoding='utf-8'),
+        logging.StreamHandler()
+    ]
+)
+logger = logging.getLogger(__name__)
+
+# Instrumentação Prometheus
+Instrumentator().instrument(app).expose(app)
+
+@app.middleware("http")
+async def log_requests(request: Request, call_next):
+    logger.info(f"Requisição recebida: {request.method} {request.url.path}")
+    response = await call_next(request)
+    logger.info(f"Resposta enviada: Status {response.status_code}")
+    return response
+```
+
+#### Uso nos Services
+
+Para coletar métricas de negócio, utilize o `PREDICTION_COUNTER` e o `ADITIVO_VALUE_GAUGE` dentro da lógica de serviço:
+
+```python
+# Exemplo de incremento de métrica
+PREDICTION_COUNTER.labels(model_type='classification', result='Sim').inc()
+
+# Exemplo de observação de valor (Histograma)
+ADITIVO_VALUE_GAUGE.observe(valor_final)
+```
+
+#### Infraestrutura (Docker & Configs)
+
+### Prometheus (`prometheus.yml`)
+Na raiz do projeto, configure onde o Prometheus deve buscar as métricas.
+```yaml
+global:
+  scrape_interval: 15s
+
+scrape_configs:
+  - job_name: 'simo-api'
+    static_configs:
+      - targets: ['host.docker.internal:8000'] # Para rodar local fora do container
+      # - targets: ['api:8000'] # Se a API estiver no mesmo docker-compose
+```
+
+### Promtail (`promtail-config.yml`)
+Configura a coleta dos arquivos de log para enviar ao Loki.
+```yaml
+clients:
+  - url: http://loki:3100/loki/api/v1/push
+
+scrape_configs:
+  - job_name: system
+    static_configs:
+      - targets: [localhost]
+        labels:
+          job: fastapi-logs
+          __path__: /var/log/*.log
+```
+
+### Docker Compose
+Adicione os serviços à sua malha:
+```yaml
+services:
+  prometheus:
+    image: prom/prometheus:latest
+    volumes:
+      - ./prometheus.yml:/etc/prometheus/prometheus.yml
+    ports:
+      - "9090:9090"
+
+  grafana:
+    image: grafana/grafana:latest
+    ports:
+      - "3000:3000"
+    environment:
+      - GF_SECURITY_ADMIN_PASSWORD=admin
+    volumes:
+      - grafana_data:/var/lib/grafana
+
+  loki:
+    image: grafana/loki:latest
+    ports:
+      - "3100:3100"
+
+  promtail:
+    image: grafana/promtail:latest
+    volumes:
+      - ./logs:/var/log
+    command: -config.file=/etc/promtail/config.yml
+```
+
+#### Otimização do Build
+
+Certifique-se de ignorar pastas de ambiente virtual e dados pesados para que o container fique leve:
+```text
+.venv/
+venv/
+data/
+models/
+results/
+__pycache__/
+.git/
+```
+
+---
+
+* Acesse o Grafana em `localhost:3000`.
+* Adicione o Prometheus como **Data Source** (`http://prometheus:9090`).
+* Adicione o Loki como **Data Source** (`http://loki:3100`).
+* Crie um Dashboard e utilize a query `simo_predictions_total` para visualizar seus dados.
+
+#### DashBoard
+
+Criar um dashboard personalizado no Grafana não é apenas uma questão de estética; é a diferença entre ter **dados espalhados** e ter **inteligência de negócio**. No seu caso, onde você lida com modelos de Machine Learning (classificação e regressão), isso se torna ainda mais crítico.
+
+Aqui estão os pilares que justificam o esforço de montar seu próprio painel:
+
+### 1. Visibilidade do "Coração" do Modelo (Saúde de ML)
+Métricas padrão de servidor (CPU/RAM) dizem se o computador está ligado, mas não dizem se o modelo está funcionando bem.
+* **Detecção de Drift:** Com o seu `ADITIVO_VALUE_GAUGE`, você consegue ver se a distribuição das predições está mudando drasticamente ao longo do tempo (ex: o modelo começou a prever apenas valores baixos?).
+* **Volume de Operações:** O `PREDICTION_COUNTER` permite visualizar o volume de requisições por tipo (batch vs. unitário), ajudando a identificar gargalos de processamento.
+
+### 2. Monitoramento de Valor de Negócio (Business Metrics)
+Dashboards personalizados permitem traduzir termos técnicos para métricas que interessam aos stakeholders:
+* **Proporção de Aprovação:** Quantos "Sim" vs. "Não" o modelo de classificação está gerando? Se houver uma anomalia (ex: 100% de "Não"), o dashboard será o primeiro a te avisar antes que um erro humano ou de dados cause prejuízo.
+* **Impacto Financeiro:** Ao monitorar os valores preditos no histograma, você consegue estimar o volume financeiro que está passando pela API em tempo real.
+
+### 3. Correlação de Eventos (Logs + Métricas)
+A grande vantagem de ter o Loki e o Prometheus integrados no mesmo dashboard é a **causalidade**:
+* Se você notar um pico de erros (`Status 500`) no gráfico, você pode clicar no ponto exato do tempo e ver os logs filtrados pelo Promtail logo abaixo. Isso reduz o **MTTR** (*Mean Time To Resolution* — Tempo Médio de Resolução) de horas para minutos.
+
+### 4. Tomada de Decisão Baseada em Dados
+Em vez de "achar" que o sistema está lento ou que o modelo está errando muito, o dashboard oferece provas:
+* **Escalabilidade:** Se o volume de `classification_batch` subir muito, você sabe que precisa aumentar o número de réplicas do container ou otimizar a infraestrutura de banco de dados.
+* **Ajuste de Modelo:** Se a maioria das predições de regressão está caindo em um *bucket* específico do seu histograma que não era esperado, é um sinal claro de que o modelo precisa de retreino.
+
+---
+
+### Exemplo de Layout Ideal para o seu Projeto:
+
+| Painel | Tipo de Gráfico | Métrica Base |
+| :--- | :--- | :--- |
+| **Volume de Predições** | Time Series (Linhas) | `sum(rate(simo_predictions_total[5m]))` |
+| **Distribuição de Aditivos** | Bar Gauge / Histograma | `simo_aditivo_value_percent_bucket` |
+| **Sucesso vs Erro** | Pie Chart (Pizza) | `status_code` (da instrumentação do FastAPI) |
+| **Logs em Tempo Real** | Logs Panel | Queries do Loki (`{job="fastapi-logs"}`) |
+
+---
+
+> **Dica de Ouro:** No Grafana, use as **Variáveis (Template variables)**. Isso permitirá que você filtre o dashboard inteiro por "Ambiente" (Dev/Prod) ou "Tipo de Modelo" com apenas um clique, sem precisar criar vários painéis diferentes.
+
+Gostaria que eu te ajudasse a montar a query **PromQL** específica para criar o gráfico de pizza de "Sim vs Não" baseado no seu código?
 
 
 ---
