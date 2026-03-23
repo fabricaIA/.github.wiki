@@ -104,6 +104,30 @@ Mapeamento das principais tecnologias utilizadas pelo perfil de **Engenheiro(a) 
 - 📘 [Documentação Oficial](https://prometheus.io/docs/)
 - 🎓 [Prometheus Getting Started](https://prometheus.io/docs/prometheus/latest/getting_started/)
 
+### Grafana
+
+- 📘 [Documentação Oficial](https://grafana.com/docs/)
+- 🎓 [Site](https://grafana.com/)
+
+### Como implementar ?
+
+Este guia descreve como implementar a pilha de observabilidade (Métricas e Logs) em projetos FastAPI utilizando a estrutura SIMO.
+
+#### Dependências
+
+#### Dependências
+
+#### Dependências
+
+#### Dependências
+
+#### Dependências
+
+#### Dependências
+
+#### Dependências
+
+
 ---
 
 ## 🗄️ Banco de Dados
