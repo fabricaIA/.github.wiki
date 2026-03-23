@@ -1,92 +1,86 @@
 # 🏭 Wiki da Fábrica de IA 🤖
 
-Bem-vindo à wiki do projeto **Fábrica de IA**, uma iniciativa voltada à aplicação de inteligência artificial para impulsionar a **transformação digital no governo do Estado do Piauí**.
+Bem-vindo à wiki oficial da **Fábrica de IA**, uma iniciativa estratégica voltada à aplicação de inteligência artificial para impulsionar a **transformação digital no governo do Estado do Piauí**.
 
-Esta wiki está estruturada para fornecer uma visão completa da organização metodológica, técnica e operacional da Fábrica de IA. Cada seção aborda um aspecto fundamental do ciclo de vida de projetos de IA, desde a concepção até a entrega contínua com práticas de MLOps e transformação digital.
-
-Sinta-se à vontade para explorar os tópicos e contribuir com o conteúdo da WIKI!
+A Fábrica de IA é um centro de excelência focado no desenvolvimento de soluções preditivas e generativas. Nosso objetivo é identificar oportunidades através da análise de dados públicos, desenvolvendo modelos que apoiem a tomada de decisão e gerem impactos positivos reais para a população piauiense.
 
 ---
 
 ## 🧭 Guia de Navegação
 
-### 🗂 Projeto e Negócio
+### 🗂️ Projeto e Negócio
 *Documentação institucional, metodológica e organizacional.*
-* [[Visão geral|projeto-visao-geral]]
-* [[Comunicação|projeto-comunicacao]]
-* [[Metodologias|projeto-metodologia]]
-* [[Organograma|projeto-organograma]]
-* [[Projetos desenvolvidos|projetos-desenvolvidos]]
+
+* [Visão Geral](projeto-visao-geral)
+* [Comunicação](projeto-comunicacao)
+* [Metodologias](projeto-metodologia)
+* [Organograma](projeto-organograma)
+* [Projetos Desenvolvidos](projetos-desenvolvidos)
 
 ---
 
 ## 👥 Perfis Profissionais
 
-Estrutura técnica da Fábrica de IA.
+Estrutura técnica e guias de referência para a equipe.
 
-### ⚙️ Eng. de Software e MLOps
-*Processos de desenvolvimento, governança de código e guias técnicos*
+### ⚙️ Engenharia de Software e MLOps
+*Processos de desenvolvimento, governança de código e guias técnicos.*
 
 * [[Git & Branching|mlops-git-flow]]
 * [[Ciclo de Vida de ML|mlops-ciclo-vida-ml]]
-* [Guias Técnicos Geral](https://github.com/fabricaIA/.github/wiki/Engenheiro(a)-de-Software)
-* [Tecnologias Indispensáveis](https://github.com/fabricaIA/.github/wiki/Tecnologias-Indispens%C3%A1veis)
+* [Guia Técnico Geral](https://github.com/fabricaIA/.github/wiki/Engenheiro(a)-de-Software)
+* [Tecnologias Indispensáveis](https://github.com/fabricaIA/.github/wiki/Tecnologias-Indispensáveis)
 * [APIs](https://github.com/fabricaIA/.github/wiki/APIs)
 
-### 🗄️ Eng. de Dados
-*Arquitetura, governança, integração e confiabilidade dos dados ao longo do ciclo de vida das soluções de IA.*
+### 🗄️ Engenharia de Dados
+*Arquitetura, governança e integração de dados.*
 
-* [[Guia Técnico Geral | Engenheiro de Dados]]
+* [Guia Técnico Geral](https://github.com/fabricaIA/.github/wiki/Engenheiro-de-Dados)
 * [Tecnologias Indispensáveis](https://github.com/fabricaIA/.github/wiki/tecnologias%E2%80%90indispensaveis%E2%80%90engenharia%E2%80%90de%E2%80%90dados)
 
----
+### 🤖 Engenharia de Machine Learning
+*Concepção, avaliação e implantação de modelos de ML.*
 
-### 🧠 Base de Conhecimento
-*Fundamentação teórica, pesquisa de modelos e referências científicas.*
-
-* **Estatística:** 
-    * [[Regressão Linear|ml-regressao-linear]]
-
-* **Machine Learning:** 
-    * [[Árvore de Decisão|ml-arvore-decisao]]
-    * [[LightGBM|lightgbm]]
-    * [[Random Forest|ml-random-forest]] 
-    * [[Regressão Logística|ml-regressao-logistica]]
-    * [[XGBoost|ml-xgboost]] 
-
-* **Deep Learning:** 
-    * [[Autoencoder|dl-autoencoder]]
-    * [[LSTM (Long Short-Term Memory)|dl-lstm]]
-    * [[MLP (Multi-Layer Perceptron)|dl-mlp]]
-    * [[Transformers|dl-transformer]]
-
-
-* **Referências e leituras complementares**
-    * [[Glossário|glossario]]
+* [Guia Técnico Geral](https://github.com/fabricaIA/.github/wiki/Engenheiro-de-Machine-Learning)
+* [Tecnologias Indispensáveis](https://github.com/fabricaIA/.github/wiki/tecnologias-indispensaveis-engenharia-de-machine-learning)
 
 ---
 
-### 🛠️ Ferramentas e Infraestrutura
-*Guias práticos sobre o stack tecnológico e ambiente computacional.*
+## 🛠️ Tecnologia e Base de Conhecimento
 
-- **Stack de Ferramentas**
-    * [[Airflow|ferramenta-airflow]]: Orquestração de DAGs e pipelines de ETL.
-    * [[Docker|ferramenta-docker]]: Containerização do ambiente de treino.
-    * [[MLflow|ferramenta-mlflow]]: Tracking de experimentos e registro de modelos.
+### Stack de Infraestrutura (MLOps)
+| Ferramenta | Função | Documentação |
+| :--- | :--- | :--- |
+| **Airflow** | Orquestração de DAGs e pipelines ETL | [Link](https://airflow.apache.org/docs/) |
+| **Docker** | Containerização de ambientes e apps | [Link](https://docs.docker.com/) |
+| **MLflow** | Tracking de experimentos e registro de modelos | [Link](https://mlflow.org/docs/latest/index.html) |
+| **FastAPI** | Criação de APIs para entrega de predições | [Link](https://fastapi.tiangolo.com/pt/) |
+| **Git** | Controle de versão e governança | [Link](https://git-scm.com/doc) |
+| **Jupyter** | Prototipagem e análise exploratória | [Link](https://docs.jupyter.org/) |
 
-
-- **Guia de Frameworks e Bibliotecas**
-
-- **Infraestrutura Computacional**
+### 🧠 Modelagem e IA
+Nossas soluções utilizam bibliotecas como *Scikit-Learn*, *PyTorch* e *TensorFlow*, abrangendo:
+* **Machine Learning Clássico:** Regressão Linear/Logística, Árvores de Decisão, Random Forest, LightGBM e XGBoost.
+* **Deep Learning:** Autoencoders, LSTM (*Long Short-Term Memory*), MLP (*Multi-Layer Perceptron*) e Transformers.
 
 ---
 
-### 📖 Como Contribuir?
-Para manter a Wiki organizada, siga estes passos ao adicionar um novo arquivo:
-1. Verifique a existência de modelos prontos para o arquivo que deseja contribuir:
-    - [[Template para apresentações|template-apresentacao]]
-    - [[Template para base de conhecimento|template-base-conhecimento]]
-    - [[Template para relatórios|template-relatorio]]
+## 🚀 Projetos em Desenvolvimento
 
-2. Adicione o link do novo arquivo na tabela correspondente acima.
-3. Abra um **Pull Request** para revisão do conteúdo.
+| Projeto | Descrição | Status | Repositório |
+| :--- | :--- | :--- | :--- |
+| **Template** | Base para novas iniciativas | ✅ Ativo | [Repositório](https://github.com/fabricaIA/Template) |
+| **SIMO** | Monitoramento de Obras e Ações Governamentais | 🛠️ Em Progresso | [Repositório](https://github.com/fabricaIA/SIMO-Desafio) |
+| **SESAPI - DNV** | Declaração de Nascido Vivo (Saúde) | 🛠️ Em Progresso | [Repositório](https://github.com/fabricaIA/sesapi-dnv) |
+| **Wiki Geral** | Documentação institucional e técnica | 📖 Referência | [Repositório](https://github.com/fabricaIA/.github/wiki) |
+
+---
+
+## 📖 Como Contribuir?
+
+1.  **Utilize os Templates:** Verifique modelos prontos para apresentações e relatórios nos repositórios.
+2.  **Atualize a Navegação:** Ao criar uma página, adicione o link nas seções correspondentes acima.
+3.  **Pull Requests:** Envie suas alterações via PR para revisão da equipe técnica.
+
+---
+*Fábrica de IA - Governo do Estado do Piauí*
