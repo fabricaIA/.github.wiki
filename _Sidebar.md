@@ -45,6 +45,7 @@
 * [[Transformers|dl-transformer]]
 
 **Leituras Complementares**
+* [[Rapid Review|rapid-review]]
 * [[Glossário|glossario]]
 
 ---
