@@ -5,11 +5,11 @@ Ao treinar um modelo, é necessário escolher hiperparâmetros como taxa de apre
 
 ## Principais características
 
-* **Eficiência amostral:** encontra boas soluções com menos avaliações da função objetivo. 
-* **Aprendizado iterativo:** utiliza os resultados anteriores para guiar a busca. 
-* **Balanceamento entre exploração e exploração:** procura tanto regiões promissoras quanto áreas ainda pouco conhecidas. 
-* **Adequada para funções caras de avaliar:** especialmente útil quando treinar o modelo leva minutos, horas ou até dias. 
-* **Otimização de caixa-preta (black-box):** não requer conhecimento da forma matemática da função objetivo nem o cálculo de gradientes. 
+* Encontra boas soluções com menos avaliações da função objetivo. 
+* Utiliza os resultados anteriores para guiar a busca. 
+* Procura tanto regiões promissoras quanto áreas ainda pouco conhecidas. 
+* Especialmente útil quando treinar o modelo leva minutos, horas ou até dias. 
+* Não requer conhecimento da forma matemática da função objetivo nem o cálculo de gradientes. 
 
 
 ## Como funciona?
