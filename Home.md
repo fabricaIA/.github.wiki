@@ -63,6 +63,10 @@ Nossas soluções utilizam bibliotecas como *Scikit-Learn*, *PyTorch* e *TensorF
 * **Machine Learning Clássico:** Regressão Linear/Logística, Árvores de Decisão, Random Forest, LightGBM e XGBoost.
 * **Deep Learning:** Autoencoders, LSTM (*Long Short-Term Memory*), MLP (*Multi-Layer Perceptron*) e Transformers.
 
+### 📈 Otimização de hiperparâmetros
+* [Grid Search](https://github.com/fabricaIA/.github/wiki/Grid-Search#o-que-%C3%A9-grid-search)
+* [Bayesian Optimization](https://github.com/fabricaIA/.github/wiki/Otimiza%C3%A7%C3%A3o-Bayesiana)
+* [Hyperband](https://github.com/fabricaIA/.github/wiki/Hyperband)
 ---
 
 ## 🚀 Projetos em Desenvolvimento
