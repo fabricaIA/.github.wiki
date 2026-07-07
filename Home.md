@@ -1,4 +1,4 @@
-# 🏭 Wiki da Fábrica de IA 🤖
+# Wiki da Fábrica de IA
 
 Bem-vindo à wiki oficial da **Fábrica de IA**, uma iniciativa estratégica voltada à aplicação de inteligência artificial para impulsionar a **transformação digital no governo do Estado do Piauí**.
 
@@ -6,9 +6,9 @@ A Fábrica de IA é um centro de excelência focado no desenvolvimento de soluç
 
 ---
 
-## 🧭 Guia de Navegação
+## Guia de Navegação
 
-### 🗂️ Projeto e Negócio
+### Projeto e Negócio
 *Documentação institucional, metodológica e organizacional.*
 
 * [Visão Geral](projeto-visao-geral)
