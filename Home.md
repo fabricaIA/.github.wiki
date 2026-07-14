@@ -62,6 +62,7 @@ Estrutura técnica e guias de referência para a equipe.
 Nossas soluções utilizam bibliotecas como *Scikit-Learn*, *PyTorch* e *TensorFlow*, abrangendo:
 * **Machine Learning Clássico:** Regressão Linear/Logística, Árvores de Decisão, Random Forest, LightGBM e XGBoost.
 * **Deep Learning:** Autoencoders, LSTM (*Long Short-Term Memory*), MLP (*Multi-Layer Perceptron*) e Transformers.
+* [**Agentes de IA:**](https://github.com/fabricaIA/.github/wiki/Agentes-de-IA) Sistemas autônomos baseados em LLMs com capacidades de raciocínio, planejamento, uso de ferramentas e tomada de decisão.
 
 ### 📈 Otimização de hiperparâmetros
 * [Grid Search](https://github.com/fabricaIA/.github/wiki/Grid-Search#o-que-%C3%A9-grid-search)
